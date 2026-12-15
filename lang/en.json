@@ -1,0 +1,17 @@
+{
+  "IMPMALAAFM.enabled.name": "Enable fire mode animations",
+  "IMPMALAAFM.enabled.hint": "Looks for a separate Automated Animations entry for burst and rapid fire attacks.",
+  "IMPMALAAFM.burstShots.name": "Burst: shots shown",
+  "IMPMALAAFM.burstShots.hint": "How many times the animation repeats for a burst.",
+  "IMPMALAAFM.rapidFireShots.name": "Rapid fire: default shots shown",
+  "IMPMALAAFM.rapidFireShots.hint": "Used when the weapon has no Rapid Fire (X) value. Otherwise X shots are shown.",
+  "IMPMALAAFM.maxShots.name": "Maximum shots shown",
+  "IMPMALAAFM.maxShots.hint": "Upper limit for any fire mode, to keep the animation readable.",
+  "IMPMALAAFM.splitSpread.name": "Divide Rapid Fire (Spread) between targets",
+  "IMPMALAAFM.splitSpread.hint": "With several targets the shots are shared out evenly, one volley per target. Each target gets at least one shot.",
+  "IMPMALAAFM.spreadStagger.name": "Delay between volleys (ms)",
+  "IMPMALAAFM.spreadStagger.hint": "Pause before the next target's volley starts.",
+  "IMPMALAAFM.debug.name": "Log to console",
+  "IMPMALAAFM.debug.hint": "Prints which Global Menu entry and shot count were chosen for each attack.",
+  "IMPMALAAFM.noAA": "Fire Modes for Automated Animations needs the Automated Animations module to be enabled."
+}
