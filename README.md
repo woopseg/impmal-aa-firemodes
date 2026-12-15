@@ -42,3 +42,9 @@ Copy `impmal-aa-firemodes` into `Data/modules/` and enable it in an Imperium Mal
 
 ## Tests
 `node --test tests/logic.test.mjs tests/main.test.mjs`
+
+## Foundry installation
+
+Install through Foundry using this Manifest URL:
+
+https://github.com/woopseg/impmal-aa-firemodes/releases/download/v0.3.1/module.json
